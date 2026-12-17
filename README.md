@@ -33,6 +33,7 @@ Publish the website on localhost.
 PROGRAM :
 
 OUTPUT:
+<img width="877" height="502" alt="image" src="https://github.com/user-attachments/assets/bbd69630-7b3d-4170-85d8-fbb6aeb4369d" />
 
 RESULT:
 A responsive, visually appealing student slot Timetable/Schedule web page using Bootstrap was designed successfully.

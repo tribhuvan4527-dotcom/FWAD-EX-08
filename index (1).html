@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAMU Schedule</title>
+
+  <!-- Bootstrap CSS and JavaScript (hosted by MaxCDN) -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <nav class="navbar navbar-inverse">
+    <div class="container-fluid">
+      <div class="navbar-header">
+        <a class="navbar-brand" href="#">CAMU Schedule</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Heading -->
+  <div class="container">
+    <div class="page-header text-center">
+      <h1>Class Timetable <br><small>Weekly Student Schedule</small></h1>
+    </div>
+
+    <!-- Timetable -->
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped table-hover">
+        <thead>
+          <tr class="info">
+            <th class="text-center">Day</th>
+            {% for slot in slots %}
+            <th class="text-center">{{ slot }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in timetable %}
+          <tr>
+            <th scope="row">{{ row.day }}</th>
+            {% for subject in row.subjects %}
+            <td>{{ subject }}</td>
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="well text-center">
+    <p>Created by {{ student_name }}</p>
+    <p><small>CAMU Schedule</small></p>
+  </footer>
+
+</body>
+</html>
